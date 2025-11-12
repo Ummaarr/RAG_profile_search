@@ -1,0 +1,10 @@
+langchain
+sentence-transformers
+faiss-cpu
+pandas
+streamlit
+
+# Note: pyarrow is a streamlit dependency but not required for basic functionality.
+# If installation fails on Python 3.14, install streamlit with --no-deps and
+# install other packages separately. The app will work without pyarrow.
+

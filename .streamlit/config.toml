@@ -1,0 +1,10 @@
+[server]
+headless = true
+
+[logger]
+level = "error"
+
+[ui]
+hideTopBar = false
+hideSidebarNav = false
+

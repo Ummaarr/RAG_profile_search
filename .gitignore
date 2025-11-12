@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+.DS_Store
+
+# Generated search index
+data/faiss_index/
+

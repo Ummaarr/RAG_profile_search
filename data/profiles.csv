@@ -1,0 +1,16 @@
+name,role,skills,experience,location,summary
+Alice Sharma,Data Scientist,"Python, Machine Learning, SQL, Pandas",3 yrs,Bangalore,Worked on building predictive models for healthcare analytics using Python and scikit-learn.
+Bob Mehta,Backend Developer,"Django, APIs, PostgreSQL, Docker",5 yrs,Delhi,Developed and deployed RESTful APIs for fintech applications handling millions of transactions.
+Carol D�Souza,Frontend Engineer,"React, JavaScript, TailwindCSS, Figma",4 yrs,Mumbai,Built responsive UI components and optimized web apps for better performance and accessibility.
+Danish Khan,DevOps Engineer,"AWS, CI/CD, Kubernetes, Terraform",6 yrs,Hyderabad,Managed cloud infrastructure automation and continuous deployment pipelines using Jenkins and AWS.
+Esha Reddy,Data Analyst,"Excel, PowerBI, SQL, Python",2 yrs,Pune,Created dashboards and analyzed customer retention data to improve sales performance.
+Farhan Sheikh,Mobile Developer,"Flutter, Dart, Firebase, REST APIs",3 yrs,Chennai,Developed cross-platform mobile apps with real-time notifications and Firebase integration.
+Gaurav Patel,AI Engineer,"Deep Learning, PyTorch, NLP, LLMs",4 yrs,Bangalore,Designed and fine-tuned transformer-based NLP models for customer sentiment analysis.
+Hina Kapoor,Project Manager,"Agile, Scrum, Jira, Team Management",7 yrs,Delhi,Led software development teams and coordinated sprint planning using Agile methodologies.
+Iqbal Hussain,Full Stack Developer,"React, Node.js, MongoDB, Express",5 yrs,Noida,Built full-stack web apps with secure authentication and scalable backend services.
+Jasmine Kaur,UI/UX Designer,"Figma, Adobe XD, UX Research, Prototyping",3 yrs,Gurgaon,Designed user-friendly interfaces and improved usability for multiple client-facing applications.
+Karan Singh,Machine Learning Engineer,"Python, TensorFlow, Scikit-learn, Data Preprocessing",4 yrs,Bangalore,Built ML models for image classification and automated data pipelines using TensorFlow.
+Leela Nair,Cloud Architect,"AWS, Azure, CloudFormation, Docker",8 yrs,Kochi,Architected hybrid cloud solutions ensuring scalability and fault tolerance for enterprise clients.
+Mohit Jain,Software Tester,"Selenium, Postman, Automation, QA",3 yrs,Jaipur,Automated functional testing and API validation for multiple microservices-based platforms.
+Nisha Verma,Business Analyst,"Requirements Gathering, SQL, PowerBI",4 yrs,Pune,Analyzed business workflows and created detailed technical requirement documents.
+Omkar Joshi,AI Researcher,"LLMs, Transformers, Python, Data Science",5 yrs,Hyderabad,Conducted research on improving LLM response quality using fine-tuned open-source models.
